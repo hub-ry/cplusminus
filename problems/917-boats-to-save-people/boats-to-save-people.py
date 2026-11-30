@@ -6,11 +6,12 @@ class Solution:
 
         boats = 0
         while (l <= r):
-            if (people[r] + people[l] > limit):
+            if l == r:
                 boats += 1
-                r -= 1
-            else:
-                boats += 1
-                r -= 1
-                l += 1
+                return boats
+            if (people[r] + people[l] <= limit):
+                l+= 1
+            r -= 1
+            boats += 1
+
         return boats 
