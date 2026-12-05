@@ -1,0 +1,10 @@
+.DS_Store
+*.out
+*.bin
+*.exe
+*.o
+a.out
+.cph/
+__pycache__/
+*.pyc
+.vscode/
