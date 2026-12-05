@@ -1,5 +1,6 @@
 my goal is to get the leetcode hat.
 
+<img src="assets/leetcode-hat.png" alt="LeetCode hat" width="220" />
 
 ---
 
