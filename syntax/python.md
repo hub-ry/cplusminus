@@ -37,6 +37,12 @@ key = tuple(sorted_cars)
 key = "".join(sorted_chars)
 ```
 
+sorted vs .sort
+```
+sorted(iterable, key=...)  # returns a new sorted list; does not mutate the original (must assign the return value)
+list.sort(key=...)         # sorts in place and returns None
+```
+
 f-strings
 ```
 rng = f"{start}->{end}"  # already a str; no need to wrap in str(...)
