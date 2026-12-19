@@ -37,6 +37,11 @@ key = tuple(sorted_cars)
 key = "".join(sorted_chars)
 ```
 
+f-strings
+```
+rng = f"{start}->{end}"  # already a str; no need to wrap in str(...)
+```
+
 Sets, runnning totals, and state
 ```
 seen = set(nums)
