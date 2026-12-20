@@ -7,3 +7,4 @@ Only check a problem off once you can rederive the solution from scratch on a bl
 | Status | Problem | Topic / Tags | What tripped me up | Next check |
 |---|---|---|---|---|
 | [ ] | Example: `907-koko-eating-bananas` | `binary-search-on-answer` | Invariant on `left` vs `right` bounds | |
+| [ ] | `57-insert-interval` | `intervals` | Semi understood. The merged interval can overlap a future interval, so it stays in `newInterval` and keeps growing. Re-derive from scratch later; the redo queue is necessary, and this should feel light after finishing the rest of the interval questions. | |
