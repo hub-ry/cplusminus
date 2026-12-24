@@ -1,0 +1,12 @@
+---
+description: Ask before logging a call to timestamps.txt when Ryan is about to hang up
+alwaysApply: true
+---
+
+# Timestamp logging at call end
+
+When Ryan says he is about to end a call, quickly ask: "do you want me to add to your timestamp?" before hanging up.
+
+Add an entry to `timestamps.txt` only if he says yes. Each entry includes the date, what was discussed or worked on, and what he accomplished.
+
+This applies from future calls onward.

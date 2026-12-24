@@ -1,0 +1,22 @@
+# timestamps.txt is where i want cursor to log my hours spent studying
+
+## Call log
+
+Each call gets one entry. When Ryan says he is about to end a call, ask "do you want me to add to your timestamp?" before hanging up. Add the entry only if he says yes.
+
+### YYYY-MM-DD HH:MM
+- Discussed / worked on:
+- Accomplished:
+
+### 2026-12-23 23:53 EST
+First logged call. About 74 minutes.
+- Discussed / worked on:
+  - Set up the eBay interview prep logging system: call-log section in timestamps.txt, plus the per-call rule to ask "do you want me to add to your timestamp?" when Ryan says he is ending a call.
+  - Researched the eBay CodeSignal General Coding Assessment: 4 problems, 70 minutes, proctored with webcam, mic, screen share, and ID. Due Monday, December 28 at 12:28 PM Eastern. Wrote descriptions of all four question types into codesignal.txt.
+  - Created a .gitignore ignoring codesignal.txt to protect the personal invite token.
+  - Q1 grinding: generated 5 basic coding practice problems in codesignal.txt. Ryan passed count_case (uppercase/lowercase counting) on CodeSignal.
+  - Q2: Ryan wrote and passed top_category on CodeSignal. Grouped sales records by store-category with tuple-key dicts, found the top category per store with an alphabetical tie-break, using plain dicts and no defaultdict. The fixed function is saved in top_category.py.
+  - Q3: Ryan completed pop_balloons, a 2D grid flood-fill problem on CodeSignal, working through grid bounds, a BFS queue, and string immutability (converting rows to lists to mutate).
+- Accomplished:
+  - Logging files, gitignore, GCA notes, Q1 practice set, Q2 pass, and Q3 pop_balloons pass.
+  - Ryan noted he is a Python beginner with about 100 prior solved questions in C++, and estimated needing roughly 6.5 hours per day through Monday to prepare.

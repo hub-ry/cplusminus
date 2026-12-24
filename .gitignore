@@ -8,3 +8,5 @@ a.out
 __pycache__/
 *.pyc
 .vscode/
+
+ebay/codesignal.txt
